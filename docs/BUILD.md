@@ -5,8 +5,8 @@ The parts are listed in [`hardware/BOM.md`](../hardware/BOM.md), which also has 
 variants; where they differ, both are given.
 
 <p align="center">
-  <img src="images/build/1-joy-inside.jpg" width="40%" alt="One-joystick variant, opened: battery on its holder over the board, joystick, four toggle switches and the rotary power switch" />
-  <img src="images/build/2-joy-inside.jpg" width="55%" alt="Two-joystick variant, opened: board and battery in the middle, a joystick on each side, switches and the rocker along the bottom" />
+  <img src="images/assembly/1-joy-inside.jpg" width="40%" alt="One-joystick variant, opened: battery on its holder over the board, joystick, four toggle switches and the rotary power switch" />
+  <img src="images/assembly/2-joy-inside.jpg" width="55%" alt="Two-joystick variant, opened: board and battery in the middle, a joystick on each side, switches and the rocker along the bottom" />
 </p>
 
 The order matters in two places: the cables are soldered to the switches and joysticks **before**
@@ -64,11 +64,11 @@ potentiometers, which is awkward once the parts are mounted. Every cable is in t
 Strip 2 mm for the crimp contacts and 7 mm at the switch lugs. Red is power, black is GND.
 
 <p align="center">
-  <img src="images/build/joystick-xy-pot.jpg" width="45%" alt="Joystick X potentiometer: GND (black), wiper (blue) and 3V3 (red) on its three lugs; twist potentiometer wires next to it" />
-  <img src="images/build/joystick-twist-pot.jpg" width="35%" alt="Twist potentiometer with its own red, white and black wires, and the button's two yellow wires" />
+  <img src="images/assembly/joystick-xy-pot.jpg" width="45%" alt="Joystick X potentiometer: GND (black), wiper (blue) and 3V3 (red) on its three lugs; twist potentiometer wires next to it" />
+  <img src="images/assembly/joystick-twist-pot.jpg" width="35%" alt="Twist potentiometer with its own red, white and black wires, and the button's two yellow wires" />
   <br/>
-  <img src="images/build/joystick-wiring.jpg" width="35%" alt="Joystick wiring at the potentiometers, seen from the side" />
-  <img src="images/build/connectors.jpg" width="35%" alt="Plugs at the board: a 6-pin joystick plug with yellow, black, blue, green, red and black wires, and two switch plugs" />
+  <img src="images/assembly/joystick-wiring.jpg" width="35%" alt="Joystick wiring at the potentiometers, seen from the side" />
+  <img src="images/assembly/connectors.jpg" width="35%" alt="Plugs at the board: a 6-pin joystick plug with yellow, black, blue, green, red and black wires, and two switch plugs" />
 </p>
 
 ## 6. Test on the bench
@@ -93,7 +93,7 @@ Screw the display into the top shell with 4 × M3 × 3 button heads, straight in
 The header points to the same side as in the photo below.
 
 <p align="center">
-  <img src="images/build/1-joy-inside-board-removed.jpg" width="70%" alt="Top shell with the display screwed in, header at the top edge; the board folded aside shows its 9-pin socket and the connector row" />
+  <img src="images/assembly/1-joy-inside-board-removed.jpg" width="70%" alt="Top shell with the display screwed in, header at the top edge; the board folded aside shows its 9-pin socket and the connector row" />
 </p>
 
 ## 8. Mount the controls
