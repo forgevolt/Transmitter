@@ -5,13 +5,27 @@ The printed enclosure, in two variants: one joystick and two.
 | Path | Contents |
 |---|---|
 | `cad/Remote.f3z` | The Fusion source, as an archive containing both variants |
-| `stl/1-joystick.stl`, `stl/2-joysticks.stl` | Print-ready meshes |
+| `stl/` | Print-ready meshes, one file per part (see below) |
 | `print-profiles/` | Bambu Studio projects, one per part and material |
+
+## Parts
+
+| Part | 1 joystick | 2 joysticks |
+|---|---|---|
+| Top shell | `1-joystick-top` | `2-joystick-top` |
+| Bottom shell | `1-joystick-bottom` | `2-joystick-bottom` |
+| Inlay(s) with carbon look | `1-joystick-inlay-display`, `1-joystick-inlay-controls` | `2-joystick-inlay` |
+| Light pipe for the charge LED | `1-joystick-light-pipe` | `2-joystick-light-pipe` |
+| Battery holder | `1-joystick-battery-holder` | `2-joystick-battery-holder` (identical file) |
+
+Each part is in `stl/` as `<name>.stl`. The print projects in `print-profiles/` carry the same name
+plus printer and material, e.g. `2-joystick-bottom-H2D-PETG-CF.3mf`. The battery holders and the
+one-joystick inlays have no print project; print them from the STL.
 
 ## Print settings
 
 Taken from the profiles in `print-profiles/`, all sliced for a **Bambu Lab H2D with a 0.4 mm
-nozzle** - except `2-Joystick-CarbonPlatePrinting`, which is an X1 Carbon project.
+nozzle** - except `2-joystick-inlay-X1C-PLA`, which is an X1 Carbon project.
 
 | | |
 |---|---|

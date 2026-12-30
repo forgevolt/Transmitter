@@ -2,7 +2,9 @@
 
 | Path | Contents |
 |---|---|
+| `BUILD.md` | Building a Transmitter, step by step |
 | `transmitter-1joy.jpg`, `transmitter-2joy.jpg` | The two photographs the top-level README shows |
+| `images/build/` | The photographs in `BUILD.md` |
 | `images/UI/` | Source PNGs for the display images compiled into the firmware |
 | `images/` | Other artwork - the hexapod and unknown-receiver icons at their original size |
 

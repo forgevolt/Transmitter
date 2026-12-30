@@ -7,7 +7,9 @@ Everything needed to have the transmitter's board made, and to change it.
 | `easyeda/ProDoc_Remote_R2_2026-08-06.epro2` | The editable EasyEDA Pro project - schematic and layout |
 | `gerber/Gerber_RemotePCB_R2_2026-08-06.zip` | Fabrication files for revision R2, zipped as a fab expects them |
 | `schematic.pdf` | The schematic as a document, readable without EasyEDA |
-| `bom.csv` | Bill of materials, with LCSC part numbers |
+| `bom.csv` | Bill of materials of the board, with LCSC part numbers |
+| `CPL_RemotePCB_R2_2026-08-06.csv` | Pick-and-place file, for having the board assembled |
+| `BOM.md` | Everything around the board: display, joysticks, switches, battery, fasteners, and the cable list |
 
 The board here is **revision R2**. The Gerber archive and the EasyEDA project carry the revision
 and the export date in their filenames, so a later revision can sit beside this one rather than
@@ -16,8 +18,9 @@ silently replacing it.
 ## Ordering a board
 
 Upload `gerber/Gerber_RemotePCB_R2_2026-08-06.zip` as it is - it is a standard Gerber and drill
-set. The BOM lists LCSC part numbers, which suits JLCPCB assembly, but nothing in the design
-depends on a particular fab.
+set. For an assembled board, add `bom.csv` and the pick-and-place file. The BOM lists LCSC part
+numbers, which suits JLCPCB assembly, but nothing in the design depends on a particular fab. The
+boards in the photos were soldered by hand, with a stencil and a hotplate.
 
 If you revise the layout, tag this repository when you order from it. A year later, "which files
 made the board in my hand" then has an answer the tree alone cannot give.

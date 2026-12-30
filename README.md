@@ -38,9 +38,34 @@ calibration, one- or two-joystick selection, sound volume, frame-rate display, a
 sound at start-up.
 
 ## Hardware
-- ESP32-WROOM-32E with 8 MB flash and no PSRAM (board package esp32 3.3.12)
-- 480x320 TFT Display (ST7796 3.5)
-- MPU6050 IMU  
+
+An ESP32-WROOM-32E (8 MB flash, no PSRAM) on a custom board, with a 3.5" 480x320 display, an
+MPU-6050 IMU, a fuel gauge, a LiPo charger and an I2S amplifier on board. Around it:
+
+| Part | 1 joystick | 2 joysticks |
+|---|---:|---:|
+| Board, revision R2 (assembled from [`bom.csv`](hardware/bom.csv), or by hand) | 1 | 1 |
+| Display 3.5" TFT, ST7796S, SPI, without touch | 1 | 1 |
+| Joystick JH-D400B-M4 (X, Y, twist, button) | 1 | 2 |
+| Toggle switch, 16 mm, with 5 V LED ring | 4 | 4 |
+| Power switch: rotary 19 mm with LED / rocker 15 mm | 1 | 1 |
+| LiPo 1S, 4000 mAh, 60 × 90 × 5 mm, with protection circuit | 1 | 1 |
+| Printed housing: top, bottom, inlays, light pipe, battery holder | 1 set | 1 set |
+| M3 heat-set inserts and screws, JST PH 2.0 plugs, 26 AWG silicone wire | | |
+
+Part numbers, sources, quantities and the cable list: [`hardware/BOM.md`](hardware/BOM.md).
+
+## Building it
+
+Step by step, with photos: [`docs/BUILD.md`](docs/BUILD.md). In short:
+
+1. Get the board assembled or solder it yourself, and check its supply rails.
+2. Print the housing, press in the heat-set inserts, glue in the inlays and the light pipe.
+3. Solder the header to the display, and the cables to the switches and joysticks - outside the
+   housing.
+4. Flash the firmware and test everything on the bench.
+5. Mount the display, the controls, the board and the battery; route the cables.
+6. Close the housing, select one or two joysticks, and calibrate.
 
 ## Repository layout
 
@@ -49,7 +74,7 @@ sound at start-up.
 | [`software/`](software) | The Arduino sketch and its TFT_eSPI configuration |
 | [`hardware/`](hardware) | PCB: EasyEDA project, Gerbers, schematic, bill of materials |
 | [`mechanics/`](mechanics) | Housing: Fusion source, STLs, print profiles |
-| [`docs/`](docs) | Photographs, wiring notes, display-image sources |
+| [`docs/`](docs) | Build instructions, photographs, wiring notes, display-image sources |
 
 ## The other end of the link
 
